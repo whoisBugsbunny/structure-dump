@@ -1,0 +1,9 @@
+├── .gitignore
+├── bin
+│   └── cli.js
+├── package-lock.json
+├── package.json
+├── README.md
+├── src
+│   └── generateTree.js
+└── structure-dump.txt
