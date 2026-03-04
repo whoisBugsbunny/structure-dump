@@ -46,7 +46,6 @@ pids
 
 # local generated files
 structure-dump.txt
-files.txt
 
 # misc
 *.local

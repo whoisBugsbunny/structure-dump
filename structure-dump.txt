@@ -1,9 +1,0 @@
-├── .gitignore
-├── files.txt
-├── LICENSE
-├── package-lock.json
-├── package.json
-├── README.md
-├── src
-│   └── generateTree.js
-└── structure-dump-1.0.0.tgz
