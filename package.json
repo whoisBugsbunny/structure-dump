@@ -1,15 +1,34 @@
 {
 	"name": "structure-dump",
 	"version": "1.0.0",
-	"description": "",
-	"main": "index.js",
-	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+	"description": "CLI tool to generate a readable file structure tree for your project.",
+	"bin": {
+		"structure-dump": "./bin/cli.js"
 	},
-	"keywords": [],
-	"author": "",
-	"license": "ISC",
 	"type": "module",
+	"license": "MIT",
+	"engines": {
+		"node": ">=16"
+	},
+	"files": [
+		"bin",
+		"src",
+		"README.md",
+		"LICENSE"
+	],
+	"keywords": [
+		"cli",
+		"file-tree",
+		"directory-tree",
+		"project-structure",
+		"tree",
+		"filesystem"
+	],
+	"author": "whoisbugsbunny",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/whoisBugsbunny/structure-dump.git"
+	},
 	"dependencies": {
 		"ignore": "^7.0.5",
 		"minimist": "^1.2.8"

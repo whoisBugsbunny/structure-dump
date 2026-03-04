@@ -6,7 +6,12 @@ import ignore from "ignore";
 const DEFAULT_IGNORES = ["node_modules", ".git", ".structuredumpignore"];
 
 export function generateTree(rootDir, options = {}) {
-    const { manualIgnore = [], useGitignore = false, includeInternals = false } = options;
+    const {
+        manualIgnore = [],
+        useGitignore = false,
+        includeInternals = false,
+        showAll = false
+    } = options;
 
     const ig = ignore();
 
@@ -16,10 +21,12 @@ export function generateTree(rootDir, options = {}) {
     }
 
     // .structuredumpignore
-    const customIgnorePath = path.join(rootDir, ".structuredumpignore");
-    if (fs.existsSync(customIgnorePath)) {
-        const content = fs.readFileSync(customIgnorePath, "utf-8");
-        ig.add(content);
+    if (!showAll) {
+        const customIgnorePath = path.join(rootDir, ".structuredumpignore");
+        if (fs.existsSync(customIgnorePath)) {
+            const content = fs.readFileSync(customIgnorePath, "utf-8");
+            ig.add(content);
+        }
     }
 
     // Load .gitignore
